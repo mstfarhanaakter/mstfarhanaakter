@@ -1,74 +1,102 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D3122,55:6B705C,100:F4A261&height=115&section=header" width="100%"/>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=mstfarhanaakter&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=mstfarhanaakter&label=Profile%20Views&color=6B705C&style=flat-square" alt="Profile Views"/>
 </p>
 
-<h1 align="center"> Hey Fellow &lt; Developers &amp; Analysts /&gt; <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"/> </h1>
+<h1 align="center">
+  Hey Fellow &lt; Developers &amp; Analysts /&gt;
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px"/>
+</h1>
 
 <p align="center">
-  <strong>M.Sc. Business Analytics &amp; Operations Research @ Katholische Universität Eichstätt-Ingolstadt</strong><br/>
-  Turning messy data and complex operational problems into clear decisions, models, and apps.
+  <strong>M.Sc. Business Analytics &amp; Operations Research</strong> · Catholic University of Eichstätt-Ingolstadt<br/>
+  <em>Turning messy data and complex operational problems into clear decisions, models, and apps.</em>
 </p>
 
 ---
 
-## 🚀 About Me <img src="https://media0.giphy.com/media/KDDpcKigbfFpnejZs6/giphy.gif" width="60px"/>
-<img align="right" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="48%"/>
+> *"Stay patient with the process—clarity compounds just like interest."*
 
-- 🎓 Pursuing **M.Sc. in Business Analytics &amp; Operations Research** at **Katholische Universität Eichstätt-Ingolstadt, Germany**
-- 📊 Focusing on **Data Analysis, Quantitative Modeling, Operations Research &amp; Decision Support**
-- 💻 Bringing practical experience in **Full-Stack Web Development** (React, PHP, Laravel, MySQL, JavaScript, Tailwind CSS) to build data-driven tools and interactive interfaces
-- 🔎 Open to **Working Student (Werkstudent), Internships, Data Analyst &amp; Analytics** roles aligned with my studies
+## About Me
 
----
+<img align="right" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="44%"/>
 
-## 🛠 Tech Stack &amp; Focus Areas <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="32px"/>
+- **Academic Track:** Pursuing an M.Sc. in Business Analytics &amp; Operations Research in Germany, building on a BBA in Marketing.
+- **Training &amp; Background:** Completed the 788-hour **IsDB-BISEW IT Scholarship Programme** in Web Application Development, with hands-on full-stack experience turning data and databases into practical applications.
+- **Target Roles:** Working Student (Werkstudent), Internship, and Data / Business Analyst or Web Developer opportunities in Germany.
 
-**Analytics, OR &amp; Data:**
-<br>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=anaconda,mysql,py,pycharm,r,matlab" />
-</div>
-<br>
-`Pandas` `NumPy` `SQL` `Operations Research &amp; Optimization` `Statistical &amp; Predictive Modeling` `Data Visualization`
-<br>
-<br>
-
-**Web &amp; Application Engineering:**
-
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,vscode,github,javascript,ts,jquery" />
-    <img src="https://skillicons.dev/icons?i=php,mysql,git,wordpress,react,laravel,vuejs,nextjs,nodejs,vite,postman" /><br>
-</div>
+<br clear="right"/>
 
 ---
 
-## 📌 What You’ll Find in My Repositories
+## Tech Stack
 
-- **Operations Research &amp; Optimization:** Resource allocation, scheduling, routing, and mathematical modeling projects with clear assumptions and trade-offs.
-- **Data Analysis &amp; Business Insights:** End-to-end data cleaning, exploratory analysis, KPI tracking, and actionable takeaways.
-- **Data &amp; Web Applications:** Analytical dashboards and web tools that make models and datasets easy to explore.
+### Analytics, Optimization &amp; Data
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=anaconda,py,pycharm,r,matlab" alt="Analytics &amp; Modeling Tools" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PANDAS-6B705C?style=for-the-badge&logo=pandas&logoColor=FAF7F2&labelColor=2D3122" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NUMPY-6B705C?style=for-the-badge&logo=numpy&logoColor=FAF7F2&labelColor=2D3122" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/SQL-6B705C?style=for-the-badge&logo=postgresql&logoColor=FAF7F2&labelColor=2D3122" alt="SQL"/>
+  <img src="https://img.shields.io/badge/OPERATIONS%20RESEARCH-F4A261?style=for-the-badge&labelColor=2D3122&color=F4A261" alt="Operations Research"/>
+  <img src="https://img.shields.io/badge/OPTIMIZATION-E76F51?style=for-the-badge&labelColor=2D3122&color=E76F51" alt="Optimization"/>
+  <img src="https://img.shields.io/badge/PREDICTIVE%20MODELING-F4A261?style=for-the-badge&labelColor=2D3122&color=F4A261" alt="Predictive Modeling"/>
+  <img src="https://img.shields.io/badge/DATA%20VISUALIZATION-E76F51?style=for-the-badge&labelColor=2D3122&color=E76F51" alt="Data Visualization"/>
+</p>
+
+### Web &amp; Application Engineering
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,vscode,github,javascript,ts,jquery" alt="Frontend &amp; Dev Tools" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,mysql,laravel,vuejs,nextjs,nodejs,react,vite,postman,git" alt="Backend &amp; Frameworks" />
+  </a>
+</p>
 
 ---
 
-## 🌐 Connect with Me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="80px"/> 
-<div align="left"> <a href="https://www.linkedin.com/in/mstfarhanaakter/"> 
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30"/> </a> 
-  <a href="mailto:mstfarhanaaktersh@gmail.com"> 
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30"/> </a> </div> <br>
+## Repositories
 
-## 📊 GitHub Stats
+- **Operations Research:** <code>Linear/Integer Programming</code> · <code>Scheduling &amp; Routing</code> · <code>Decision Modeling</code>
+- **Data Analysis:** <code>EDA</code> · <code>Data Cleaning</code> · <code>KPI Tracking</code> · <code>Forecasting</code>
+- **Data &amp; Web Apps:** <code>Dashboards</code> · <code>REST APIs</code> · <code>Full-Stack Projects</code>
 
-<table style="background-color: transparent; width: 100%;">
+---
+
+## Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mstfarhanaakter/">
+    <img src="https://img.shields.io/badge/LinkedIn-6B705C?style=for-the-badge&logo=linkedin&logoColor=FAF7F2&labelColor=2D3122" height="32" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mstfarhanaaktersh@gmail.com">
+    <img src="https://img.shields.io/badge/Email-F4A261?style=for-the-badge&logo=gmail&logoColor=2D3122&color=F4A261" height="32" alt="Email"/>
+  </a>
+</p>
+
+---
+
+## GitHub Activity
+
+<table align="center">
   <tr>
     <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=mstfarhanaakter&theme=tokyonight&hide_border=true" height="280" alt="GitHub Streak"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=mstfarhanaakter&theme=gruvbox&hide_border=true" height="240" alt="GitHub Streak"/>
     </td>
     <td>
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mstfarhanaakter&theme=aura" height="280" alt="Profile Summary"/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mstfarhanaakter&theme=gruvbox" height="240" alt="Profile Summary"/>
     </td>
   </tr>
-  
 </table>
