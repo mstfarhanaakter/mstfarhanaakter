@@ -93,10 +93,10 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=mstfarhanaakter&theme=gruvbox&hide_border=true" height="240" alt="GitHub Streak"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=mstfarhanaakter&theme=gruvbox&hide_border=true" height="240" width="100%" alt="GitHub Streak"/>
     </td>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mstfarhanaakter&theme=gruvbox" height="240" alt="Profile Summary"/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mstfarhanaakter&theme=gruvbox" height="240" width="100%" alt="Profile Summary"/>
     </td>
   </tr>
 </table>
