@@ -11,19 +11,19 @@
 </h1>
 
 <p align="center">
-  <strong>M.Sc. Business Analytics &amp; Operations Research</strong> · Catholic University of Eichstätt-Ingolstadt<br/>
+  <strong>M.Sc. Business Analytics &amp; Operations Research</strong> · Katholische Universität of Eichstätt-Ingolstadt, <img src="https://flagcdn.com/w20/de.png" width="22" alt="Germany Flag"/><br/>
   <em>Turning messy data and complex operational problems into clear decisions, models, and apps.</em>
 </p>
 
 ---
 
-> *"Stay patient with the process—clarity compounds just like interest."*
+> *"Building skills, shipping code, and letting consistency compound. No shortcuts."*
 
 ## About Me
 
 <img align="right" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="44%"/>
 
-- **Academic Track:** Pursuing an M.Sc. in Business Analytics &amp; Operations Research in Germany, building on a BBA in Marketing.
+- **Academic Track:** Pursuing an M.Sc. in Business Analytics &amp; Operations Research in Germany, building on a BBA in Marketing (Begum Rokeya University, Rangpur, <img src="https://flagcdn.com/w20/bd.png" width="24" alt="Bangladesh Flag"/> ).
 - **Training &amp; Background:** Completed the 788-hour **IsDB-BISEW IT Scholarship Programme** in Web Application Development, with hands-on full-stack experience turning data and databases into practical applications.
 - **Target Roles:** Working Student (Werkstudent), Internship, and Data / Business Analyst or Web Developer opportunities in Germany.
 
