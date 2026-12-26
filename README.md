@@ -42,13 +42,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PANDAS-6B705C?style=for-the-badge&logo=pandas&logoColor=FAF7F2&labelColor=2D3122" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NUMPY-6B705C?style=for-the-badge&logo=numpy&logoColor=FAF7F2&labelColor=2D3122" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/SQL-6B705C?style=for-the-badge&logo=postgresql&logoColor=FAF7F2&labelColor=2D3122" alt="SQL"/>
-  <img src="https://img.shields.io/badge/OPERATIONS%20RESEARCH-F4A261?style=for-the-badge&labelColor=2D3122&color=F4A261" alt="Operations Research"/>
-  <img src="https://img.shields.io/badge/OPTIMIZATION-E76F51?style=for-the-badge&labelColor=2D3122&color=E76F51" alt="Optimization"/>
-  <img src="https://img.shields.io/badge/PREDICTIVE%20MODELING-F4A261?style=for-the-badge&labelColor=2D3122&color=F4A261" alt="Predictive Modeling"/>
-  <img src="https://img.shields.io/badge/DATA%20VISUALIZATION-E76F51?style=for-the-badge&labelColor=2D3122&color=E76F51" alt="Data Visualization"/>
+  <img src="https://img.shields.io/badge/PANDAS-6B705C?style=for-the-badge&logo=pandas&logoColor=FAF7F2&labelColor=2D3122" height="24" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NUMPY-6B705C?style=for-the-badge&logo=numpy&logoColor=FAF7F2&labelColor=2D3122" height="24" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/SQL-6B705C?style=for-the-badge&logo=postgresql&logoColor=FAF7F2&labelColor=2D3122" height="24" alt="SQL"/>
+  <img src="https://img.shields.io/badge/OPERATIONS%20RESEARCH-F4A261?style=for-the-badge&labelColor=2D3122&color=F4A261" height="24" alt="Operations Research"/>
+  <img src="https://img.shields.io/badge/OPTIMIZATION-E76F51?style=for-the-badge&labelColor=2D3122&color=E76F51" height="24" alt="Optimization"/>
+  <img src="https://img.shields.io/badge/PREDICTIVE%20MODELING-F4A261?style=for-the-badge&labelColor=2D3122&color=F4A261" height="24" alt="Predictive Modeling"/>
+  <img src="https://img.shields.io/badge/DATA%20VISUALIZATION-E76F51?style=for-the-badge&labelColor=2D3122&color=E76F51" height="24" alt="Data Visualization"/>
 </p>
 
 ### Web &amp; Application Engineering
